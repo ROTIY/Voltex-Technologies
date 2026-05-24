@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Blog - AI Learning Insights & Tips{% endblock %}
+
+{% block content %}
+<div class="blog-hero">
+    <h1>AI Learning Blog</h1>
+    <p>Insights, tips, and news about AI in education</p>
+</div>
+
+<div class="blog-grid">
+    {% for post in blog_posts %}
+    <article class="blog-card">
+        <div class="blog-category">{{ post.category }}</div>
+        <h2>{{ post.title }}</h2>
+        <div class="blog-meta">
+            <span><i class="fas fa-user"></i> {{ post.author }}</span>
+            <span><i class="fas fa-calendar"></i> {{ post.date }}</span>
+            <span><i class="fas fa-clock"></i> {{ post.read_time }}</span>
+        </div>
+        <p class="blog-excerpt">{{ post.excerpt }}</p>
+        <a href="{{ url_for('blog_post', post_id=post.id) }}" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+    </article>
+    {% endfor %}
+</div>
+
+<div class="newsletter-section">
+    <div class="newsletter-content">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get the latest articles and AI learning tips delivered to your inbox</p>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn-primary">Subscribe</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

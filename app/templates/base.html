@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Voltex Technologies</title>
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', path='style.css') }}">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </head>
+    <body>
+        <header>
+            <div id="navbar">
+                {% include 'nav_bar.html' %}
+            </div>
+        </header>
+        <main class="main-content">
+            {% block content %}{% endblock %}
+        </main>
+       <footer>
+    <div class="footer-container">
+        <!-- Brand Block -->
+        <div class="footer-brand">
+            <h3>Voltex Technologies</h3>
+            <p>Innovating the Future of Automation in Kenya</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="{{ url_for('whatsapp') }}" aria-label="Whatsapp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <!-- Navigation Block -->
+        <nav class="footer-nav" aria-label="Footer Navigation">
+            <h4>Quick Links</h4>
+            <ul>
+                <li>
+                    <a href="{{ url_for('root') }}" class="{% if request.url.path == '/' %}active{% endif %}">Home</a>
+                </li>
+                <li>
+                    <a href="{{ url_for('services') }}" class="{% if request.url.path == '/services' %}active{% endif %}">Services</a>
+                </li>
+                <li>
+                    <a href="{{ url_for('about') }}" class="{% if request.url.path == '/about' %}active{% endif %}">About Us</a>
+                </li>
+                <li>
+                    <a href="{{ url_for('blog') }}" class="{% if request.url.path == '/blog' %}active{% endif %}">News</a>
+                </li>
+                <li>
+                    <a href="{{ url_for('contact') }}" class="{% if request.url.path == '/contact' %}active{% endif %}">Contact Us</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Legal / Copyright Bottom Bar -->
+    <div class="footer-bottom">
+        <p>&copy; 2026 Voltex Technologies. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

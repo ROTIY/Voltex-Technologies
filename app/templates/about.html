@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}About Voltex Technologies - Our Mission & Team{% endblock %}
+
+{% block content %}
+<div class="about-hero">
+    <h1>About Voltex Technologies</h1>
+    <p>Innovating education through artificial intelligence</p>
+</div>
+
+<div class="mission-section">
+    <div class="mission-content">
+        <h2>Our Mission</h2>
+        <p>At Voltex Technologies, we're revolutionizing how students learn by combining cutting-edge AI with educational expertise. Our mission is to make personalized learning accessible to every student, regardless of their background or location.</p>
+        <p>Founded in 2023, we've grown from a small team of AI enthusiasts to a leading EdTech company serving thousands of students across Africa and beyond.</p>
+    </div>
+    <div class="mission-image">
+        <i class="fas fa-chalkboard"></i>
+    </div>
+</div>
+
+<div class="values">
+    <h2 class="section-title">Our Core Values</h2>
+    <div class="values-grid">
+        <div class="value-card">
+            <i class="fas fa-lightbulb"></i>
+            <h3>Innovation First</h3>
+            <p>Always pushing the boundaries of what AI can do for education.</p>
+        </div>
+        <div class="value-card">
+            <i class="fas fa-users"></i>
+            <h3>Student-Centric</h3>
+            <p>Every decision starts with what's best for learners.</p>
+        </div>
+        <div class="value-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Privacy & Security</h3>
+            <p>Your data is protected with enterprise-grade security.</p>
+        </div>
+    </div>
+</div>
+
+<div class="team-section">
+    <h2 class="section-title">Meet Our Team</h2>
+    <div class="team-grid">
+        {% for member in team_members %}
+        <div class="team-card">
+            <div class="team-image">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <h3>{{ member.name }}</h3>
+            <p class="team-role">{{ member.role }}</p>
+            <p class="team-bio">{{ member.bio }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="cta-section">
+    <h2>Join Us in Transforming Education</h2>
+    <p>Be part of the learning revolution</p>
+    <a href="{{ url_for('contact') }}" class="btn-primary">Contact Us</a>
+</div>
+{% endblock %}

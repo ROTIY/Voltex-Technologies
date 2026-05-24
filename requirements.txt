@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+jinja2
+pytest
+httpx
+Requests
+pydantic
+pytest-asyncio
+pytest-cov
+staticjinja
+python-multipart
+python-dotenv

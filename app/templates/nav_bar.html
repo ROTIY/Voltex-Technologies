@@ -1,0 +1,17 @@
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <a href="{{ url_for('root') }}"><i class="fas fa-bolt"></i><span>Voltex Technologies</span></a>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="{{ url_for('root') }}" class="{% if request.url.path == '/' %}active{% endif %}">Home</a></li>
+            <li><a href="{{ url_for('services') }}" class="{% if request.url.path == '/services' %}active{% endif %}">Services</a></li>
+            <li><a href="{{ url_for('about') }}" class="{% if request.url.path == '/about' %}active{% endif %}">About Us</a></li>
+            <li><a href="{{ url_for('blog') }}" class="{% if request.url.path == '/blog' %}active{% endif %}">News</a></li>
+            <li><a href="{{ url_for('contact') }}" class="{% if request.url.path == '/contact' %}active{% endif %}">Contact Us</a></li>
+        </ul>
+    </div>
+</nav>

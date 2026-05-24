@@ -1,0 +1,84 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">
+            Transform Your Notes Into <br><span class="gradient-text">Actionable Insights</span>
+        </h1>
+        <p class="hero-subtitle">
+            Upload your notes and let our AI create comprehensive summaries, quizzes, flashcards,
+            and personalized study guides. Join thousands of students studying smarter, not harder.
+        </p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('login') }}" class="btn-primary">Get Started Free <i class="fas fa-arrow-right"></i></a>
+            <a href="#" class="btn-secondary">Watch Demo <i class="fas fa-play"></i></a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <div class="floating-card card-1">
+            <i class="fas fa-file-alt"></i>
+            <span>Upload Notes</span>
+        </div>
+        <div class="floating-card card-2">
+            <i class="fas fa-robot"></i>
+            <span>AI Analysis</span>
+        </div>
+        <div class="floating-card card-3">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Study Guide</span>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <h2 class="section-title">How It Works</h2>
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-upload"></i>
+            </div>
+            <h3>1. Upload Your Notes</h3>
+            <p>Upload PDFs, Word docs, or text files. Any subject, any format.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-magic"></i>
+            </div>
+            <h3>2. AI Processing</h3>
+            <p>Our AI analyzes and structures your content intelligently.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-chalkboard-user"></i>
+            </div>
+            <h3>3. Get Your Tools</h3>
+            <p>Receive summaries, quizzes, flashcards, and study guides instantly.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats">
+    <div class="stat-item">
+        <div class="stat-number">10K+</div>
+        <div class="stat-label">Active Students</div>
+    </div>
+    <div class="stat-item">
+        <div class="stat-number">95%</div>
+        <div class="stat-label">Grade Improvement</div>
+    </div>
+    <div class="stat-item">
+        <div class="stat-number">50K+</div>
+        <div class="stat-label">Notes Processed</div>
+    </div>
+</section>
+
+<!-- Demo CTA Section -->
+<section class="demo-section">
+    <h2 class="section-title">Ready to Study Smarter?</h2>
+    <p class="demo-text">Try our interactive demo and see how AI transforms your notes</p>
+    <a href="#" class="btn-primary-large">Launch Demo <i class="fas fa-rocket"></i></a>
+</section>
+{% endblock %}
